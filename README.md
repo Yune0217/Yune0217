@@ -1,14 +1,17 @@
 <p align="center">
-  <img src="" alt="Pixel Cat" width="500" height="250" />
+  <img src="yuyu.gif" alt="Pixel Cat" width="200" />
+  hello everyone
 </p>
 
---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 [![Skills](https://skillicons.dev/icons?i=php,sqlite,mysql,html,css,js,ruby,c,cpp,cs,java,python,go,flask,django,r,figma,rust,arduino,cloudflare,arch,kali,ubuntu,debian,windows,apple,flutter,jquery,bash,tailwind,bootstrap,sass,vue,nuxtjs,angular,svelte,nextjs,vite,webpack,opencv,tensorflow,pytorch,sklearn,anaconda,aws,azure,gcp,firebase,vercel,netlify,heroku,lua,supabase,julia,kotlin,docker,kubernetes,terraform,ansible,jenkins,githubactions,gitlab,prometheus,grafana,matlab,nginx,powershell,unity,unreal,godot,nodejs,express,nestjs,graphql,kafka,vscode,visualstudio,idea,webstorm,phpstorm,rider,vim,neovim,sublime,postman,obsidian,notion,ts,laravel,redis,react,postgres,mongodb,dart,ai,ae,pr,xd,au,blender,autocad,clion,atom,spotify,ps,swift,maven,spring,pycharm,redhat,fastapi,linux,git,discord,github,androidstudio,electron,tauri,qt,dotnet,rails,raspberrypi,ros,regex,sentry,latex,markdown,stackoverflow,linkedin&perline=20)](https://skillicons.dev)
 
----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### Software & Tools
+#### Software & Tools
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" alt="Word" />
   <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
