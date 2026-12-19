@@ -11,6 +11,13 @@
 
 [![Skills](https://skillicons.dev/icons?i=php,sqlite,mysql,html,css,js,ruby,c,cpp,cs,java,python,go,flask,django,r,figma,rust,arduino,cloudflare,arch,kali,ubuntu,debian,windows,apple,flutter,jquery,bash,tailwind,bootstrap,sass,vue,nuxtjs,angular,svelte,nextjs,vite,webpack,opencv,tensorflow,pytorch,sklearn,anaconda,aws,azure,gcp,firebase,vercel,netlify,heroku,lua,supabase,julia,kotlin,docker,kubernetes,terraform,ansible,jenkins,githubactions,gitlab,prometheus,grafana,matlab,nginx,powershell,unity,unreal,godot,nodejs,express,nestjs,graphql,kafka,vscode,visualstudio,idea,webstorm,phpstorm,rider,vim,neovim,sublime,postman,obsidian,notion,ts,laravel,redis,react,postgres,mongodb,dart,ai,ae,pr,xd,au,blender,autocad,clion,atom,spotify,ps,swift,maven,spring,pycharm,redhat,fastapi,linux,git,discord,github,androidstudio,electron,tauri,qt,dotnet,rails,raspberrypi,ros,regex,sentry,latex,markdown,stackoverflow,linkedin&perline=20)](https://skillicons.dev)
 
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Yune0217&show_icons=true&theme=tokyonight&hide_border=true&card_width=1000" alt="GitHub Stats" />
+  <br><br>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yune0217&theme=tokyonight&hide_border=true" width="1000" alt="GitHub Streak" />
+</div>
+
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <h3 align="center">ソフトウェア</h3>
