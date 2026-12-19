@@ -22,6 +22,29 @@
   <img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense" />
   <img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white" alt="Tailscale" />
   <img src="https://img.shields.io/badge/GNS3-0D2C3E?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="GNS3" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Ollama-111827?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX" />
+  <img src="https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black" alt="Weights and Biases" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
+  <img src="https://img.shields.io/badge/ComfyUI-23272F?style=for-the-badge&logo=python&logoColor=white" alt="ComfyUI" />
+  <img src="https://img.shields.io/badge/RAG_&_Vector_DBs-0F766E?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG and Vector DBs" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-312E81?style=for-the-badge&logo=sparkles&logoColor=white" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/AI_Agents-1F2937?style=for-the-badge&logo=robot&logoColor=white" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Fine--Tuning-7C2D12?style=for-the-badge&logo=huggingface&logoColor=white" alt="Fine-Tuning" />
+  <img src="https://img.shields.io/badge/Computer_Vision-1E3A8A?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision" />
+  <img src="https://img.shields.io/badge/NLP-374151?style=for-the-badge&logo=python&logoColor=white" alt="NLP" />
   <img src="https://img.shields.io/badge/TCP/IP_&_Subnetting-1F2937?style=for-the-badge&logo=cloudflare&logoColor=white" alt="TCP/IP and Subnetting" />
   <img src="https://img.shields.io/badge/VLANs_&_Routing-0F766E?style=for-the-badge&logo=cisco&logoColor=white" alt="VLANs and Routing" />
   <img src="https://img.shields.io/badge/OWASP_Top_10-7C2D12?style=for-the-badge&logo=shield&logoColor=white" alt="OWASP Top 10" />
